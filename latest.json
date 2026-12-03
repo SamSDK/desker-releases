@@ -1,6 +1,6 @@
 {
-  "version": "",
-  "url": "",
-  "notes": "Desker does not publish installers yet. This manifest is deliberately inert: an empty version can never compare as newer, so the opt-in update checker finds nothing and offers nothing. It will carry a real version, a public Release asset URL, and that file's sha256 once releases are published.",
-  "sha256": ""
+  "version": "1.100.0",
+  "url": "https://github.com/SamSDK/desker-releases/releases/download/v1.100.0/DeskerSetup-1.100.0.exe",
+  "notes": "Edge Glass, sticky notes, Smart Collections, a Timer that counts down to a date, a Draw eyedropper, Script panel buttons, and the beta fixes.",
+  "sha256": "4f78ed583b940e2ced2670a6a5dbbcc6254fcebc7e16693a37e52147b7b079a7"
 }

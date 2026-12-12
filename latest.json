@@ -1,6 +1,6 @@
 {
-  "version": "1.100.0",
-  "url": "https://github.com/SamSDK/desker-releases/releases/download/v1.100.0/DeskerSetup-1.100.0.exe",
-  "notes": "Edge Glass, sticky notes, Smart Collections, a Timer that counts down to a date, a Draw eyedropper, Script panel buttons, and the beta fixes.",
-  "sha256": "4f78ed583b940e2ced2670a6a5dbbcc6254fcebc7e16693a37e52147b7b079a7"
+  "version": "1.101.0",
+  "url": "https://github.com/SamSDK/desker-releases/releases/download/v1.101.0/DeskerSetup-1.101.0.exe",
+  "notes": "The drop shelf, the Bookmarks panel, focus sessions, Quick Launcher keys that open, send and type, a new welcome guide and app icon, and a stability sweep.",
+  "sha256": "a529c7d44716e441280b01abf2d9f9869d048ebefde455792d2e6bf6b7a114b2"
 }
